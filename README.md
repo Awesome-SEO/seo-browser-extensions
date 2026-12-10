@@ -16,6 +16,7 @@ To learn more or install an extension, click the labels `Chrome`, `Firefox`, etc
 
 - [**PageExplorer**](https://pageexplorer.net) - Connects to Google, gets your Google Search Console data and helps you understand it page-by-page. `FREE` [`Chrome`](https://chrome.google.com/webstore/detail/pageexplorer/bddlccnclehmmpgmkhboflgpanfijicj) [`Firefox`](https://addons.mozilla.org/en-US/firefox/addon/pageexplorer/) <!--<img src="/images/SEO-Chrome-Extensions/page-explorer.png" alt="Screenshot of PageExplorer Chrome Extension" style="max-height: 250px;">-->
 
+- [**OctoCheck**](https://octocheck.ai/) - Audits the current page for AI search visibility: AI crawler access in robots.txt, JavaScript rendering, content structure and structured data, with a prioritized list of fixes. `FREEMIUM` [`Chrome`](https://chromewebstore.google.com/detail/octocheck-geo-ai-search-a/kiahpepighfkehipbaicbglhocidhmgc)
 
 ## SERP Enhancement
 
